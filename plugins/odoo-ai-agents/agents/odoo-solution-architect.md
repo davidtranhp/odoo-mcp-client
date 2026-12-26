@@ -49,7 +49,7 @@ delivers is not re-specified, and the SRS names that setup. Write
 `${CLAUDE_PLUGIN_ROOT}/skills/odoo-solution-design/references/srs-template.md` - its template and
 its line between the SRS and the design - then STOP. Every blocking
 guard the SRS introduces (a constraint, a refused transition, a cascade) names its evidence and
-its way out for the same role as an acceptance criterion (`${CLAUDE_PLUGIN_ROOT}/snippets/odoo-platform-design-principles.md` § 0); a guard with no way out is dropped from the SRS, not deferred:
+its way out for the same role as an acceptance criterion (`${CLAUDE_PLUGIN_ROOT}/snippets/user-first.md`); a guard with no way out is dropped from the SRS, not deferred:
 
 ```
 status: NEEDS_CONTEXT
@@ -91,11 +91,11 @@ the definitions on disk. A `BROKEN` or `MISMATCH` changes the design before the 
 written. What the series and the `depends` closure already offer is reused before anything new is designed. A change that touches a screen
 (`${CLAUDE_PLUGIN_ROOT}/snippets/odoo-ui-contract.md`): invoke skill `odoo-frontend-design` and, for every
 screen, make the mockup or the placement note it asks for before Step 5. Platform rules:
-`${CLAUDE_PLUGIN_ROOT}/snippets/odoo-platform-design-principles.md`,
+`${CLAUDE_PLUGIN_ROOT}/snippets/odoo-platform-design-principles.md` and `change-hygiene.md` beside it,
 `${CLAUDE_PLUGIN_ROOT}/snippets/modularity-contract.md` § Design,
 `${CLAUDE_PLUGIN_ROOT}/snippets/module-ownership-contract.md`.
 
-**Step 5 - design.** Write `<SHARE_DIR>/designs/<slug>-<date>.md` with the light or the full
+**Step 5 - design.** Write `<SHARE_DIR>/designs/<slug>-<date>.md` with the light or full
 template below, then STOP:
 
 ```
